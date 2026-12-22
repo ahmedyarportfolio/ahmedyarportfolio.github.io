@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FBF8F3">
+  <title>Personal Projects | Ahmedyar's Portfolio</title>
+  <meta name="claude:search" content="Personal projects and achievements page of a marketing portfolio: a moving photo collage and spinning record at the top, a brochure design, music cover art with play buttons for 30-second song previews, a photography gallery, travel photos from around Europe, a university scholarship and marketing certifications, in a warm, light gallery layout.">
+  <meta name="description" content="Design work, music, photography, travel and achievements by Ahmedyar.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="top.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Ahmedyar<span>.</span></a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="projects.html" aria-current="page"><span class="wide-only">Personal </span>Projects</a></li>
+          <li><a href="index.html#get-in-touch">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="work">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Work I make for the love of it.</h1>
+          <p>Design, music, photography and the places I've explored.</p>
+          <a href="#design" class="btn">
+            Explore the work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          </a>
+        </div>
+        <!-- Moving photo collage. Each column lists its three photos twice so the loop has no gap: change both copies together -->
+        <div class="hero-art collage" role="img" aria-label="A moving collage of Ahmedyar's photographs, with a spinning record">
+          <div class="collage-window">
+            <div class="collage-tilt">
+              <div class="collage-col">
+                <img src="berlin.jpg" alt="" width="480" height="720">
+                <img src="arran.jpg" alt="" width="480" height="720">
+                <img src="jura.jpg" alt="" width="480" height="720">
+                <img src="berlin.jpg" alt="" width="480" height="720">
+                <img src="arran.jpg" alt="" width="480" height="720">
+                <img src="jura.jpg" alt="" width="480" height="720">
+              </div>
+              <div class="collage-col">
+                <img src="northern-ireland.jpg" alt="" width="480" height="720">
+                <img src="uni-tower-2.jpg" alt="" width="480" height="720">
+                <img src="vienna.jpg" alt="" width="480" height="720">
+                <img src="northern-ireland.jpg" alt="" width="480" height="720">
+                <img src="uni-tower-2.jpg" alt="" width="480" height="720">
+                <img src="vienna.jpg" alt="" width="480" height="720">
+              </div>
+              <div class="collage-col">
+                <img src="azad-kashmir.jpg" alt="" width="480" height="720">
+                <img src="kelvingrove.jpg" alt="" width="480" height="720">
+                <img src="uni-tower-1.jpg" alt="" width="480" height="720">
+                <img src="azad-kashmir.jpg" alt="" width="480" height="720">
+                <img src="kelvingrove.jpg" alt="" width="480" height="720">
+                <img src="uni-tower-1.jpg" alt="" width="480" height="720">
+              </div>
+            </div>
+          </div>
+          <div class="record"><div class="record-disc"><span class="record-label"></span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Print and ad design -->
+    <section class="section section-alt" id="design">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Print and ad design</h2>
+            <p>A tri-fold brochure for Ceramize, a DIY ceramics studio.</p>
+          </div>
+        </div>
+        <div class="brochures">
+          <figure>
+            <img src="brochure-outside.jpg" alt="Outside panels of the Ceramize brochure" width="1600" height="1236" loading="lazy">
+            <figcaption><strong>Outside panels</strong><span>Cover, contact details and a creative call to action.</span></figcaption>
+          </figure>
+          <figure>
+            <img src="brochure-inside.jpg" alt="Inside panels of the Ceramize brochure" width="1600" height="1236" loading="lazy">
+            <figcaption><strong>Inside panels</strong><span>Who they are and how the DIY studio works.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Music: each play button's data-src points at a 30-second preview in the audio folder -->
+    <section class="section" id="music">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Music</h2>
+            <p>Tracks I write and release as AHMDYR. Press play for a preview.</p>
+          </div>
+        </div>
+        <div class="music">
+          <figure class="track">
+            <div class="track-cover">
+              <img src="for-you.jpg" alt="Cover art for For You: a lone figure on desert dunes under a full moon" width="1280" height="720" loading="lazy">
+              <button class="track-play" type="button" data-src="for-you.mp3" aria-label="Play a preview of For You">
+                <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1.2"/><rect x="14" y="4.5" width="4" height="15" rx="1.2"/></svg>
+              </button>
+              <span class="track-progress"><span></span></span>
+            </div>
+            <figcaption><strong>For You</strong><span>AHMDYR</span></figcaption>
+          </figure>
+          <figure class="track">
+            <div class="track-cover">
+              <img src="frenzy.jpg" alt="Cover art for Frenzy: a silhouette in a pink and lilac haze" width="1200" height="1200" loading="lazy">
+              <video class="track-video" src="frenzy-cover.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+              <button class="track-play" type="button" data-src="frenzy.mp3" aria-label="Play a preview of Frenzy">
+                <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1.2"/><rect x="14" y="4.5" width="4" height="15" rx="1.2"/></svg>
+              </button>
+              <span class="track-progress"><span></span></span>
+            </div>
+            <figcaption><strong>Frenzy</strong><span>AHMDYR</span></figcaption>
+          </figure>
+          <figure class="track">
+            <div class="track-cover">
+              <img src="worth-dying-for.jpg" alt="Cover art for Is It Worth Dying For?: misty hills under a pale sky" width="1200" height="1200" loading="lazy">
+              <button class="track-play" type="button" data-src="worth-dying-for.mp3" aria-label="Play a preview of Is It Worth Dying For?">
+                <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1.2"/><rect x="14" y="4.5" width="4" height="15" rx="1.2"/></svg>
+              </button>
+              <span class="track-progress"><span></span></span>
+            </div>
+            <figcaption><strong>Is It Worth Dying For?</strong><span>AHMDYR</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photography: add more photos by copying a <figure> block (rows of three look cleanest) -->
+    <section class="section section-alt" id="photography">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Photography</h2>
+            <p>Quiet moments, bright lights and open skies.</p>
+          </div>
+        </div>
+        <div class="photos">
+          <figure class="photo">
+            <img src="cherry-blossoms.jpg" srcset="small-cherry-blossoms.jpg 640w, cherry-blossoms.jpg 1200w" sizes="(max-width: 600px) 46vw, 380px" alt="A path lined with pink cherry blossom trees" width="1200" height="1500" loading="lazy">
+          </figure>
+          <figure class="photo">
+            <img src="skardu.jpg" srcset="small-skardu.jpg 640w, skardu.jpg 1200w" sizes="(max-width: 600px) 46vw, 380px" alt="An oar dipping into a still lake below misty, snowy peaks" width="1200" height="1500" loading="lazy">
+          </figure>
+          <figure class="photo">
+            <img src="christmas-market.jpg" srcset="small-christmas-market.jpg 640w, christmas-market.jpg 1056w" sizes="(max-width: 600px) 46vw, 380px" alt="A lit-up Ferris wheel and carousel at a Christmas market at night" width="1056" height="1320" loading="lazy">
+          </figure>
+          <figure class="photo">
+            <img src="paddleboarder.jpg" srcset="small-paddleboarder.jpg 640w, paddleboarder.jpg 1200w" sizes="(max-width: 600px) 46vw, 380px" alt="A lone paddleboarder on a deep blue sea" width="1200" height="1500" loading="lazy">
+          </figure>
+          <figure class="photo">
+            <img src="abbottabad.jpg" srcset="small-abbottabad.jpg 640w, abbottabad.jpg 1200w" sizes="(max-width: 600px) 46vw, 380px" alt="A city spread below hills at dusk" width="1200" height="1500" loading="lazy">
+          </figure>
+          <figure class="photo">
+            <img src="road-trip.jpg" srcset="small-road-trip.jpg 640w, road-trip.jpg 1200w" sizes="(max-width: 600px) 46vw, 380px" alt="An empty road running through a forest in low sun" width="1200" height="1500" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Travel -->
+    <section class="section" id="travel">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Travel</h2>
+            <p>From old city streets to the Scottish coast.</p>
+          </div>
+        </div>
+        <div class="travel">
+          <figure class="photo">
+            <img src="edinburgh.jpg" srcset="small-edinburgh.jpg 640w, edinburgh.jpg 1200w" sizes="(max-width: 600px) 46vw, 380px" alt="Edinburgh Castle seen through autumn branches" width="1200" height="1500" loading="lazy">
+            <figcaption>Edinburgh, Scotland</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="normafa.jpg" srcset="small-normafa.jpg 640w, normafa.jpg 1200w" sizes="(max-width: 600px) 46vw, 380px" alt="A frosted tree and picnic bench in winter fog at Normafa" width="1200" height="1500" loading="lazy">
+            <figcaption>Normafa, Hungary</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="gdansk.jpg" srcset="small-gdansk.jpg 640w, gdansk.jpg 1200w" sizes="(max-width: 600px) 46vw, 380px" alt="Colourful townhouses lining a busy street in Gda&#324;sk old town" width="1200" height="1500" loading="lazy">
+            <figcaption>Gda&#324;sk, Poland</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="glasgow.jpg" srcset="small-glasgow.jpg 640w, glasgow.jpg 1200w" sizes="(max-width: 600px) 46vw, 380px" alt="The University tower above a river lined with autumn trees in Glasgow" width="1200" height="1500" loading="lazy">
+            <figcaption>Glasgow, Scotland</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="millport.jpg" srcset="small-millport.jpg 640w, millport.jpg 1200w" sizes="(max-width: 600px) 46vw, 380px" alt="Hazy blue mountains across the water from Millport" width="1200" height="1500" loading="lazy">
+            <figcaption>Millport, Scotland</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="oban.jpg" srcset="small-oban.jpg 640w, oban.jpg 1200w" sizes="(max-width: 600px) 46vw, 380px" alt="Oban's harbour and rooftops on a grey day" width="1200" height="1500" loading="lazy">
+            <figcaption>Oban, Scotland</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section section-alt" id="achievements">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Achievements</h2>
+            <p>Certifications and milestones I'm proud of.</p>
+          </div>
+        </div>
+        <div class="achievements">
+          <div class="achievement scholarship">
+            <div class="scholarship-photo">
+              <img src="uni-building.jpg" srcset="small-uni-building.jpg 640w, uni-building.jpg 1400w" sizes="(max-width: 600px) 54vw, 500px" alt="Sunlit sandstone buildings around a green lawn at the University of Glasgow" width="1400" height="1120" loading="lazy">
+            </div>
+            <div class="scholarship-text">
+              <div>
+                <h3>International Leadership Scholarship</h3>
+                <p>University of Glasgow</p>
+              </div>
+              <img src="university-of-glasgow.png" alt="" width="480" height="148" loading="lazy">
+            </div>
+          </div>
+          <div class="achievement cert">
+            <div class="cert-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="15" y="3" width="5" height="18" rx="2.5" fill="#F9AB00"/><rect x="9.5" y="9" width="5" height="12" rx="2.5" fill="#E37400"/><circle cx="6.5" cy="18.5" r="2.5" fill="#E37400"/></svg></div>
+            <h3>Google Analytics</h3>
+            <p class="certified"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#C9835A"/><path d="M7.2 12.4l3.2 3.2 6.4-6.8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Certified</p>
+          </div>
+          <div class="achievement cert">
+            <div class="cert-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#FF7A59" stroke-width="2.2" stroke-linecap="round"><circle cx="14.5" cy="14.5" r="3.6"/><path d="M14.5 10.9V6.5M11.6 12.4L6.8 8.6M12 17.2l-2.6 2.6"/></g><circle cx="14.5" cy="5.2" r="1.8" fill="#FF7A59"/><circle cx="5.8" cy="7.8" r="1.6" fill="#FF7A59"/></svg></div>
+            <h3>HubSpot</h3>
+            <p class="certified"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#C9835A"/><path d="M7.2 12.4l3.2 3.2 6.4-6.8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Certified</p>
+          </div>
+          <div class="achievement cert">
+            <div class="cert-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 17.5L12 7" stroke="#FBBC04" stroke-width="5" stroke-linecap="round"/><path d="M12 7l5.5 10.5" stroke="#4285F4" stroke-width="5" stroke-linecap="round"/><circle cx="6.5" cy="17.5" r="2.5" fill="#34A853"/></svg></div>
+            <h3>Google Ads</h3>
+            <p class="certified"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#C9835A"/><path d="M7.2 12.4l3.2 3.2 6.4-6.8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Certified</p>
+          </div>
+          <div class="achievement cert">
+            <div class="cert-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 14.2c0-4.3 2.2-7.7 4.8-7.7 3.9 0 5.6 11 9.4 11 1.9 0 2.8-1.6 2.8-3.4 0-4.2-2.2-7.6-4.8-7.6-3.9 0-5.6 11-9.4 11-1.6 0-2.8-1.4-2.8-3.3z" fill="none" stroke="#0866FF" stroke-width="2.4" stroke-linejoin="round"/></svg></div>
+            <h3>Meta Ads</h3>
+            <p class="certified"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#C9835A"/><path d="M7.2 12.4l3.2 3.2 6.4-6.8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Certified</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact prompt -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-box">
+          <h2>Like what you see?</h2>
+          <p>I'd love to hear about your brand.</p>
+          <div class="contact-links">
+            <a href="index.html#get-in-touch" class="btn">
+              Get in touch
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ahmedyar. Islamabad, Pakistan.</span>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="case-studies.html">Case Studies</a>
+        <a href="projects.html"><span class="wide-only">Personal </span>Projects</a>
+        <a href="index.html#get-in-touch">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="music.js"></script>
+</body>
+</html>
